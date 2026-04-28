@@ -1,0 +1,35 @@
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    
+}
+
+header nav{
+    gap: 20px;
+    
+}
+
+.header_right{
+    gap: 100px;
+    height: 100%;
+}
+
+.import{
+    gap: 20px;
+    height: 100%;
+}
+
+.header_btn{
+    width: 120px;
+    height: 45%;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+
+.navigation a{
+    color: #4b5563;
+}
