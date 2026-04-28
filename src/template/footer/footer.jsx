@@ -1,5 +1,5 @@
 import "./footer.css"
-import c from "../../assets/icon.png";
+import c from "../../assets/Icon.png";
 
 export default function Footer() {
   return (
